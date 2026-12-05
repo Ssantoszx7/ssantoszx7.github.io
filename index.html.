@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>SSANTOSZX7 | Oficial</title>
-<meta name="description" content="SSANTOSZX7 — MTA, GTA San Andreas e universo gamer.">
+<meta name="description" content="Site oficial SSANTOSZX7 — MTA, GTA San Andreas e universo gamer.">
 
 <style>
 * {
@@ -22,7 +22,7 @@ html {
 body {
   font-family: Arial, sans-serif;
   background: #07090d;
-  color: white;
+  color: #fff;
   overflow-x: hidden;
 }
 
@@ -68,7 +68,7 @@ nav a:hover {
   color: #ff3545;
 }
 
-/* CENÁRIO PRINCIPAL */
+/* INÍCIO */
 
 .hero {
   min-height: 680px;
@@ -76,18 +76,14 @@ nav a:hover {
   align-items: center;
   padding: 80px 10%;
   position: relative;
-
   background:
     linear-gradient(90deg,
-      rgba(5,7,12,.96) 0%,
-      rgba(5,7,12,.72) 42%,
-      rgba(5,7,12,.18) 100%),
-
-    linear-gradient(0deg,
-      #07090d 0%,
-      transparent 35%),
-
-    url("cenario.png") center/cover no-repeat;
+      rgba(5,7,12,.98) 0%,
+      rgba(5,7,12,.78) 45%,
+      rgba(5,7,12,.22) 100%),
+    linear-gradient(0deg, #07090d 0%, transparent 35%),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85")
+    center/cover no-repeat;
 }
 
 .hero-content {
@@ -160,6 +156,8 @@ h1 span {
   border-color: white;
 }
 
+/* DETALHES */
+
 .hero-line {
   position: absolute;
   bottom: 0;
@@ -193,8 +191,6 @@ section {
   color: #ed2939;
 }
 
-/* SOBRE */
-
 .about {
   background: #0a0d13;
 }
@@ -209,7 +205,7 @@ section {
   font-size: 16px;
 }
 
-/* PROJETOS */
+/* CARDS */
 
 .projects {
   background: #07090d;
@@ -322,7 +318,7 @@ footer span {
   color: #ed2939;
 }
 
-/* RESPONSIVO */
+/* CELULAR */
 
 @media (max-width: 850px) {
   .cards {
@@ -367,7 +363,6 @@ footer span {
   .hero {
     min-height: 560px;
     padding: 60px 7%;
-    background-position: center;
   }
 
   h1 {
@@ -411,7 +406,6 @@ footer span {
 <main>
 
 <section class="hero" id="inicio">
-
   <div class="hero-content">
 
     <div class="tag">MTA • GTA SAN ANDREAS • GAMER</div>
@@ -435,11 +429,9 @@ footer span {
   </div>
 
   <div class="hero-line"></div>
-
 </section>
 
 <section class="about" id="sobre">
-
   <div class="about-content">
 
     <div class="section-label">01 / SOBRE MIM</div>
@@ -456,7 +448,6 @@ footer span {
     </p>
 
   </div>
-
 </section>
 
 <section class="projects" id="projetos">
@@ -497,7 +488,6 @@ footer span {
     </div>
 
   </div>
-
 </section>
 
 <section class="social-section" id="redes">
@@ -513,7 +503,7 @@ footer span {
   </p>
 
   <div class="socials">
-    <!-- Troque # pelos links reais das suas redes -->
+    <!-- Substitua # pelos links reais das suas redes -->
     <a href="#" target="_blank" rel="noopener">INSTAGRAM</a>
     <a href="#" target="_blank" rel="noopener">TIKTOK</a>
     <a href="#" target="_blank" rel="noopener">DISCORD</a>
