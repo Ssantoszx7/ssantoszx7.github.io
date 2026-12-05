@@ -75,17 +75,17 @@ section{padding:65px 7%}
     <div class="card">
       <h3>Lives ao vivo</h3>
       <p>Acompanhe minhas transmissões e participe da comunidade.</p>
-      <a href="https://www.youtube.com/@ssantoszx_7" target="_blank">ACESSAR CANAL →</a>
+      <a href=" target="_blank">ACESSAR CANAL →</a>
     </div>
     <div class="card">
       <h3>MTA Battle Royale</h3>
       <p>Partidas, PvP, evolução e momentos intensos no MTA.</p>
-      <a href="https://www.youtube.com/@ssantoszx_7" target="_blank">VER VÍDEOS →</a>
+      <a href=" target="_blank">VER VÍDEOS →</a>
     </div>
     <div class="card">
       <h3>Novidades</h3>
       <p>Fique por dentro dos próximos vídeos e projetos do canal.</p>
-      <a href="https://www.youtube.com/@ssantoszx_7" target="_blank">ACOMPANHAR →</a>
+      <a href= target="_blank">ACOMPANHAR →</a>
     </div>
   </div>
 </section>
@@ -94,7 +94,7 @@ section{padding:65px 7%}
   <h2 class="section-title">MINHAS <span>REDES</span></h2>
   <p style="color:#b7bdc8">Me acompanhe também nas outras plataformas:</p>
   <div class="socials">
-    <a href="https://www.youtube.com/@ssantoszx_7" target="_blank">YouTube</a>
+    <a href= target="_blank">YouTube</a>
     <a href="#" target="_blank">TikTok</a>
     <a href="#" target="_blank">Instagram</a>
     <a href="#" target="_blank">Discord</a>
