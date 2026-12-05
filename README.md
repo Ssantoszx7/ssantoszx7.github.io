@@ -60,7 +60,7 @@ section{padding:65px 7%}
     <div class="tag">GAMER • MTA • GTA</div>
     <h1>SEJA BEM-VINDO AO <span>MEU MUNDO.</span></h1>
     <p>Gameplay, PvP, Battle Royale e muita ação. Acompanhe minhas lives, vídeos e novidades do universo gamer.</p>
-    <a class="btn" href="https://www.youtube.com/@ssantoszx_7" target="_blank">ASSISTIR NO YOUTUBE</a>
+    <a class="btn" href=" target="_blank">ASSISTIR NO YOUTUBE</a>
   </div>
 </section>
 
